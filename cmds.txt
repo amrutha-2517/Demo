@@ -1,0 +1,53 @@
+Microsoft Windows [Version 10.0.26100.4946]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Admin\OneDrive\Desktop\ammub>git init
+Initialized empty Git repository in C:/Users/Admin/OneDrive/Desktop/ammub/.git/
+
+C:\Users\Admin\OneDrive\Desktop\ammub>git status
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        tanji.jpeg
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+C:\Users\Admin\OneDrive\Desktop\ammub>git add .
+
+C:\Users\Admin\OneDrive\Desktop\ammub>get status
+'get' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Users\Admin\OneDrive\Desktop\ammub>git status
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   tanji.jpeg
+
+
+C:\Users\Admin\OneDrive\Desktop\ammub>git commit -m "first code"
+[master (root-commit) 75933ff] first code
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 tanji.jpeg
+
+C:\Users\Admin\OneDrive\Desktop\ammub>git status
+On branch master
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        cmds.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+C:\Users\Admin\OneDrive\Desktop\ammub>git branch -M main
+
+C:\Users\Admin\OneDrive\Desktop\ammub>git remote add origin https://github.com/amrutha-2517/Demo.git
+
+C:\Users\Admin\OneDrive\Desktop\ammub>git push -u origin main
+
+------------------------------------------------------------------------------
